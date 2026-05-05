@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Controle de Produtos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📦 Controle de Produtos</h1>
+
+    <form id="formProduto" class="card">
+        <h2>Novo Produto</h2>
+
+        <div class="grid">
+            <input type="text" id="nome" placeholder="Nome do produto" required>
+
+            <input type="number" id="valor" placeholder="Valor unitário" required>
+
+            <select id="unidade" required>
+                <option value="">Unidade</option>
+                <option value="un">Unidade</option>
+                <option value="kg">Kg</option>
+                <option value="lt">Litro</option>
+            </select>
+        </div>
+
+        <textarea id="caracteristicas" placeholder="Características"></textarea>
+
+        <div class="tipos">
+            <label><input type="radio" name="tipo" value="1"> Isento</label>
+            <label><input type="radio" name="tipo" value="2"> 8%</label>
+            <label><input type="radio" name="tipo" value="3"> 10%</label>
+            <label><input type="radio" name="tipo" value="4"> 12%</label>
+            <label><input type="radio" name="tipo" value="5"> 17%</label>
+        </div>
+
+        <button type="submit">Adicionar Produto</button>
+    </form>
+
+    <div class="card">
+        <h2>Lista de Produtos</h2>
+
+        <div id="lista" class="lista"></div>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
